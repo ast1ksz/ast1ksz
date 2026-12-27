@@ -4,10 +4,17 @@ Web & App Developer based in Ukraine.
 
 I build modern websites, web applications and automation tools.
 
+## Featured project
+
+### BLACKLINE — Barbershop Website
+
+A premium, responsive barbershop concept with a service catalog, interactive barber profiles and a simulated appointment flow.
+
+**[▶ View live demo](https://ast1ksz.github.io/blackline/)** · [Repository](https://github.com/ast1ksz/blackline)
+
+*Portfolio concept — no real appointments or personal data collection.*
+
 ## What I build
 - Responsive websites
 - Web applications
 - Custom digital tools
-
-## Projects
-My portfolio is currently in development.
