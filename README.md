@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Anton 👋
 
-<!--
-**ast1ksz/ast1ksz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web & App Developer based in Ukraine.
 
-Here are some ideas to get you started:
+I build modern websites, web applications and automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+- Responsive websites
+- Web applications
+- Custom digital tools
+
+## Projects
+My portfolio is currently in development.
