@@ -6,6 +6,14 @@ I build modern websites, web applications and automation tools.
 
 ## Featured projects
 
+### Moka Room — Specialty Coffee
+
+A cinematic, scroll-driven café experience featuring interactive coffee preparation, drink and pastry showcases, and responsive desktop and mobile visuals.
+
+**[▶ View live demo](https://ast1ksz.github.io/moka-room/)** · [Repository](https://github.com/ast1ksz/moka-room)
+
+*Creative portfolio concept — no real orders or customer data collection.*
+
 ### Basalte · Volcan · Mousse — 3D Fragrance Collection
 
 An interactive WebGL experience set in a cinematic mountain landscape, with three fragrances, 3D product interaction and animated fragrance notes.
